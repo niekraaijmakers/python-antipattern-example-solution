@@ -1,0 +1,48 @@
+<!-- Grades Table -->
+<div class="card">
+    <h2>Grades ({{ grades|length }})</h2>
+    
+    {% if grades %}
+    <div class="table-responsive">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Student</th>
+                    <th>Course</th>
+                    <th>Grade</th>
+                    <th>Semester</th>
+                    <th>Credits</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for grade in grades %}
+                <tr>
+                    <td>{{ grade.id }}</td>
+                    <td><strong>{{ grade.student_name }}</strong></td>
+                    <td>{{ grade.course }}</td>
+                    <td>
+                        <span class="badge badge-grade-{{ grade.grade.replace('+', 'plus').replace('-', 'minus') }}">
+                            {{ grade.grade }}
+                        </span>
+                    </td>
+                    <td>{{ grade.semester }}</td>
+                    <td>{{ grade.credits }}</td>
+                    <td>
+                        <form method="POST" action="{{ url_for('grades.delete_grade', grade_id=grade.id) }}" 
+                              class="inline-form"
+                              onsubmit="return confirm('Delete this grade record?');">
+                            <button type="submit" class="btn btn-danger btn-small">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+    <p class="no-results">No grades found.</p>
+    {% endif %}
+</div>
+

@@ -1,0 +1,62 @@
+<!-- Create Grade Form -->
+<div class="card">
+    <h2>Add New Grade</h2>
+    <form method="POST" action="{{ url_for('grades.create_grade') }}" class="form-grid">
+        <div class="form-group">
+            <label for="student_id">Student *</label>
+            <select id="student_id" name="student_id" required>
+                <option value="">-- Select Student --</option>
+                {% for student_id, student_name in students %}
+                <option value="{{ student_id }}">{{ student_name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="course">Course *</label>
+            <input type="text" id="course" name="course" required list="course-list">
+            <datalist id="course-list">
+                {% for course in courses %}
+                <option value="{{ course }}">
+                {% endfor %}
+            </datalist>
+        </div>
+        
+        <div class="form-group">
+            <label for="grade">Grade *</label>
+            <select id="grade" name="grade" required>
+                <option value="">-- Select Grade --</option>
+                <option value="A">A</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B">B</option>
+                <option value="B-">B-</option>
+                <option value="C+">C+</option>
+                <option value="C">C</option>
+                <option value="C-">C-</option>
+                <option value="D">D</option>
+                <option value="F">F</option>
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <label for="semester">Semester *</label>
+            <input type="text" id="semester" name="semester" required list="semester-list" placeholder="e.g. Fall 2024">
+            <datalist id="semester-list">
+                {% for semester in semesters %}
+                <option value="{{ semester }}">
+                {% endfor %}
+            </datalist>
+        </div>
+        
+        <div class="form-group">
+            <label for="credits">Credits</label>
+            <input type="number" id="credits" name="credits" min="1" max="6" value="3">
+        </div>
+        
+        <div class="form-group">
+            <button type="submit" class="btn btn-success">Add Grade</button>
+        </div>
+    </form>
+</div>
+

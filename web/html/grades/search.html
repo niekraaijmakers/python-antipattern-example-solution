@@ -1,0 +1,33 @@
+<!-- Search and Filter -->
+<div class="card">
+    <h2>Search & Filter</h2>
+    <form method="GET" action="{{ url_for('grades.list_grades') }}" class="filter-form">
+        <div class="form-group">
+            <label for="student">Search student</label>
+            <input type="text" id="student" name="student" value="{{ student_filter }}" placeholder="Student name...">
+        </div>
+        
+        <div class="form-group">
+            <label for="course">Search course</label>
+            <input type="text" id="course" name="course" value="{{ course_filter }}" placeholder="Course name...">
+        </div>
+        
+        <div class="form-group">
+            <label for="semester">Filter by semester</label>
+            <select id="semester" name="semester">
+                <option value="">All Semesters</option>
+                {% for semester in semesters %}
+                <option value="{{ semester }}" {% if semester == semester_filter %}selected{% endif %}>
+                    {{ semester }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        
+        <div class="form-group">
+            <button type="submit" class="btn btn-primary">Apply Filters</button>
+            <a href="{{ url_for('grades.list_grades') }}" class="btn btn-secondary">Clear</a>
+        </div>
+    </form>
+</div>
+

@@ -1,0 +1,40 @@
+<!-- Create Student Form -->
+<div class="card">
+    <h2>Add New Student</h2>
+    <form method="POST" action="{{ url_for('students.create_student') }}" class="form-grid">
+        <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="16" max="100">
+        </div>
+        
+        <div class="form-group">
+            <label for="major">Major</label>
+            <input type="text" id="major" name="major" list="major-list">
+            <datalist id="major-list">
+                {% for major in majors %}
+                <option value="{{ major }}">
+                {% endfor %}
+            </datalist>
+        </div>
+        
+        <div class="form-group">
+            <label for="gpa">GPA</label>
+            <input type="number" id="gpa" name="gpa" step="0.01" min="0" max="4.0">
+        </div>
+        
+        <div class="form-group">
+            <button type="submit" class="btn btn-success">Add Student</button>
+        </div>
+    </form>
+</div>
+

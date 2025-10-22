@@ -1,0 +1,70 @@
+/* ============ Badges ============ */
+.badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.badge-high {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.badge-medium {
+    background: #fff3e0;
+    color: #ef6c00;
+}
+
+.badge-low {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.badge-grade-A {
+    background: #4caf50;
+    color: white;
+}
+
+.badge-grade-Aminus {
+    background: #66bb6a;
+    color: white;
+}
+
+.badge-grade-Bplus {
+    background: #29b6f6;
+    color: white;
+}
+
+.badge-grade-B {
+    background: #ffa726;
+    color: white;
+}
+
+.badge-grade-Bminus {
+    background: #ff9800;
+    color: white;
+}
+
+.badge-grade-Cplus {
+    background: #ff7043;
+    color: white;
+}
+
+.badge-grade-C {
+    background: #f44336;
+    color: white;
+}
+
+.badge-grade-Cminus {
+    background: #e53935;
+    color: white;
+}
+
+.badge-grade-D,
+.badge-grade-F {
+    background: #757575;
+    color: white;
+}
+

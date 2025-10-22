@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Student Management System{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to Student Management System</h1>
+    <p class="subtitle">A well-architected web application demonstrating best practices</p>
+    
+    <div class="feature-cards">
+        <div class="card">
+            <div class="card-icon">👥</div>
+            <h2>Student Management</h2>
+            <p>Create, view, and manage student records with ease.</p>
+            <a href="{{ url_for('students.list_students') }}" class="btn btn-primary">View Students</a>
+        </div>
+        
+        <div class="card">
+            <div class="card-icon">📊</div>
+            <h2>Grade Tracking</h2>
+            <p>Track and manage student grades across all courses.</p>
+            <a href="{{ url_for('grades.list_grades') }}" class="btn btn-primary">View Grades</a>
+        </div>
+    </div>
+    
+    <div class="architecture-info">
+        <h2>✨ Architecture Highlights</h2>
+        <ul class="highlights-list">
+            <li><strong>Separation of Concerns:</strong> Models, Services, Routes, and Templates are separated</li>
+            <li><strong>Service Layer:</strong> Business logic is isolated for reusability and testing</li>
+            <li><strong>Template Inheritance:</strong> Using Jinja2 for DRY HTML templates</li>
+            <li><strong>Context Managers:</strong> Proper database connection handling</li>
+            <li><strong>Validation:</strong> Input validation in the service layer</li>
+            <li><strong>Error Handling:</strong> Proper exception handling and user feedback</li>
+            <li><strong>RESTful Routes:</strong> Clean URL structure and HTTP methods</li>
+            <li><strong>Static Assets:</strong> Separated CSS and JavaScript files</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
+

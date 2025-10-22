@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}Students - Student Management System{% endblock %}
+
+{% block content %}
+<h1>Student Directory</h1>
+
+{% include 'students/create.html' %}
+
+{% include 'students/search.html' %}
+
+{% include 'students/list.html' %}
+
+{% endblock %}
+

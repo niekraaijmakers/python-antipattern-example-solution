@@ -1,0 +1,38 @@
+/* ============ CSS Variables - Alternative Theme ============ */
+/* 
+ * This file demonstrates modularity - swap this with variables.css
+ * in style.css to completely change the look and feel!
+ * 
+ * Features:
+ * - Warmer, earth-tone color palette
+ * - Tighter spacing for more compact layout
+ * - Softer borders and shadows
+ */
+:root {
+    /* Color Palette - Warm Earth Tones */
+    --primary-color: #d97706;      /* Amber/Orange */
+    --secondary-color: #92400e;    /* Dark Brown */
+    --success-color: #059669;      /* Emerald Green */
+    --danger-color: #dc2626;       /* Red */
+    --warning-color: #f59e0b;      /* Amber */
+    --info-color: #0284c7;         /* Sky Blue */
+    
+    /* Text Colors - Higher Contrast */
+    --text-color: #1f2937;         /* Dark Gray */
+    --text-light: #6b7280;         /* Medium Gray */
+    --bg-color: #fef3c7;           /* Light Amber Background */
+    --card-bg: #fffbeb;            /* Cream White */
+    
+    /* Borders & Shadows - Softer */
+    --border-color: #d97706;       /* Amber borders */
+    --border-radius: 4px;          /* Sharper corners */
+    --box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);  /* Subtle shadow */
+    
+    /* Spacing System - Tighter/More Compact */
+    --spacing-xs: 0.375rem;        /* 6px - tighter */
+    --spacing-sm: 0.75rem;         /* 12px - tighter */
+    --spacing-md: 1rem;            /* 16px - tighter */
+    --spacing-lg: 1.5rem;          /* 24px - tighter */
+    --spacing-xl: 2rem;            /* 32px - tighter */
+}
+

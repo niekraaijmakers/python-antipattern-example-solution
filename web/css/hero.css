@@ -1,0 +1,30 @@
+/* ============ Hero Section ============ */
+.hero {
+    text-align: center;
+    padding: var(--spacing-xl) 0;
+}
+
+.architecture-info {
+    margin-top: var(--spacing-xl);
+    text-align: left;
+}
+
+.highlights-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-md);
+}
+
+.highlights-list li {
+    background: var(--card-bg);
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    border-left: 4px solid var(--primary-color);
+}
+
+.highlights-list strong {
+    color: var(--primary-color);
+}
+
